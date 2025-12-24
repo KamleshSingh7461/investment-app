@@ -1,0 +1,70 @@
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    background: var(--color-bg);
+    /* Clean background */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 0;
+    transition: background 0.2s;
+}
+
+.card:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0;
+    flex: 1;
+}
+
+.symbol {
+    font-weight: 500;
+    color: var(--color-text);
+    font-size: 1rem;
+}
+
+.name {
+    display: none;
+    /* Hide full name in dense list, or make it subtle */
+}
+
+.price {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text);
+    text-align: right;
+    min-width: 80px;
+}
+
+.change,
+.changeValue {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.change {
+    font-size: 0.85rem;
+    margin-left: 0.5rem;
+}
+
+.changeValue {
+    display: none;
+    /* Already showing percent in header or change format */
+}
+
+/* Zerodha Specific Colors */
+.up {
+    color: #4caf50;
+}
+
+.down {
+    color: #df514c;
+}
+
+/* Kite Red */
